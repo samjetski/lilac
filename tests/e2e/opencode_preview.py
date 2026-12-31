@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Exercise the gateway config with native OpenCode and a loopback streaming fixture."""
 import argparse
 import json

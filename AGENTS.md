@@ -1,9 +1,16 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Working on Lilac
 
 Start with [Contributing](docs/contributing.md) for toolchain requirements,
 the [check commands](docs/contributing.md#commands), and fixture conventions.
 The [architecture](docs/implementation/architecture.md) describes the intended
 system; use the [usage guide](docs/usage.md) for the shipped CLI.
+
+Start each new Lilac-authored file that supports comments with
+`SPDX-License-Identifier: GPL-3.0-or-later` in the file's comment syntax.
+Keep shebangs and required first-line directives first. Do not add comments
+to strict JSON or checksum files, or replace third-party licence notices.
 
 | When changing | Read first |
 | --- | --- |

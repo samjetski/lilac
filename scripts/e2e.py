@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Python 3.10+ entry point for the isolated infrastructure lanes."""
 import sys
 from pathlib import Path

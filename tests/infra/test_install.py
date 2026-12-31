@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Exercise the piped installer with a local Git remote and a stub Go compiler."""
 import os
 from pathlib import Path

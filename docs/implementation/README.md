@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Implementation guides
 
 | Component | Lilac design and procedures | Integration evidence |

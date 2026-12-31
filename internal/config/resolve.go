@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package config resolves optional, selector-based preferences entirely in memory.
 package config
 

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // credential-probe exercises generated credentials only. Native writes are opt-in.
 package main
 

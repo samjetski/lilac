@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Host credential storage
 
 For the external contracts and observed platform behavior behind the adapters, see [Keychain, Secret Service and sbx evidence](../specs/credentials.md).

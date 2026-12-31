@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """One native diagnostic turn. Loaded into the target helper, or run inside sbx."""
 import json
 import os

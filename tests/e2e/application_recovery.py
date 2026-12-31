@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Kill real CLI processes before forwarding generation and after upstream minting."""
 import http.client
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer

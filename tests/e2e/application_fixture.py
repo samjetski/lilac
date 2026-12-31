@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Ownership and Compose selection shared by the opt-in application fixtures."""
 import json
 import os

@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Use Anthropic-hosted Claude through Lilac
 
 Keep your Anthropic API key on the gateway. Claude Code and OpenCode use the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package client plans native client configuration without gateway or credential-store access.
 package client
 

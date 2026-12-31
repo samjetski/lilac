@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Deterministic OpenAI Chat/Responses upstream for the actual Anthropic gateway bridge."""
 import argparse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer

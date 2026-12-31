@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Discover upstream models and refresh client metadata
 
 **To update existing clients after a gateway change**, use the public alias

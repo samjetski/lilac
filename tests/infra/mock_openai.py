@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Deterministic, account-free OpenAI upstream. Deliberately no streaming."""
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer

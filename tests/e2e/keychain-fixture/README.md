@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Separate-process macOS Keychain fixture
 
 Opt-in helper for a desktop-driven production credential callback test. Build

@@ -1,4 +1,11 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Contributing to Lilac
+
+By submitting a contribution, you agree to license it under the same terms as
+Lilac: the [GNU General Public License](../LICENCE), version 3 or (at the
+recipient's option) any later version (`GPL-3.0-or-later`). Use the SPDX
+identifier `GPL-3.0-or-later` in new source file headers.
 
 Start with the [architecture](implementation/architecture.md) for component ownership and the [control plane](implementation/control-plane.md) for CLI dispatch and preference resolution. When changing a subsystem, use its development guide:
 
@@ -82,11 +89,11 @@ It is separate from portable CI and requires explicit opt-in for inference.
 
 ## Review and release
 
-Changes to `main` require peer approval on the current PR revision and a
-green build. Wait for all four portable matrix jobs and the native Messages
-fixture. Update and recheck a branch that is behind `main`; obtain fresh review
-after changes. Until the repository is public, follow this rule by convention:
-do not merge when checks cannot run, and do not push changes directly to `main`.
+All changes to `main`, including the maintainer's own, go through a pull
+request. Merge only when the branch is up to date and all five required CI
+jobs pass. The solo maintainer can merge their own PR without a second
+reviewer. For external contributions, the maintainer reviews and approves
+the final diff before merging; recheck any changes pushed after approval.
 
 Release tags use `vMAJOR.MINOR.PATCH`, with candidates `-rc.1`, `-rc.2`, etc.
 Start at `v0.1.0-rc.1`. Before 1.0, use patch for compatible fixes, minor for
@@ -94,7 +101,7 @@ features or breaking changes (call out breaks), and major for the 1.0
 compatibility commitment. From 1.0, breaking changes bump major. Do not
 change an existing tag.
 
-From a clean checkout of the **reviewed, green** revision on `origin/main`,
+From a clean checkout of the green release revision on `origin/main`,
 fetch current tags and preview a candidate:
 
 ```sh

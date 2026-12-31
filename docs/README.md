@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Using Lilac
 
 1. [Install or update Lilac](install.md), including macOS signing and Keychain access.

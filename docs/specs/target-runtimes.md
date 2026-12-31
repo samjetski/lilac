@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # SSH and Docker Sandboxes: integration evidence
 
 These are historical observations of the versions named below. The v2 kit experiments are not instructions for deploying current v3 kits. See the [harness procedures](../implementation/e2e.md) to reproduce them.

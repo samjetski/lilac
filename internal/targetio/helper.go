@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package targetio embeds the bounded Python target executor and its wire types.
 package targetio
 

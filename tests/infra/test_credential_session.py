@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Hermetic tests: no native bus or credential operations."""
 import json
 import os

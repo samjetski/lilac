@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in, unprivileged Linux OpenCode/sbx smoke against a disposable TLS fixture."""
 import argparse
 from contextlib import contextmanager

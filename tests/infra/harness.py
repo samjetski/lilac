@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Isolated real-runtime fixtures. Python 3.10+, standard library only."""
 import argparse
 import contextlib

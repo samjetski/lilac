@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // client preferences
 {
   "unknown": {"url": "https://example.invalid/", "n": 9007199254740993},

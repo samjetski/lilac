@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Apply a captured client bundle as the guest user, then mark it ready."""
 import base64
 import importlib.util

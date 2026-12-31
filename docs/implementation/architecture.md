@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # lilac architecture
 
 For observed behavior behind the design, see [gateway and native client runs](../specs/application-e2e.md), [credential backends](../specs/credentials.md), and [target runtime contracts](../specs/target-runtimes.md).

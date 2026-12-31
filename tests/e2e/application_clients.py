@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in local and real-SSH application tests against a retained gateway fixture."""
 import argparse
 import hashlib

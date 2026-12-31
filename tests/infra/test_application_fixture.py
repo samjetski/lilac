@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Portable no-Docker checks for application fixture ownership and selection."""
 import importlib.util
 import json

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in disposable macOS Keychain desktop experiment (Python 3.10+)."""
 
 import argparse

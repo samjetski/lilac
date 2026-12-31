@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Gateway slice
 
 `Init` creates only missing bootstrap files. The native source is

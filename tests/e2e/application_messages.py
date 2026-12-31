@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Probe Anthropic Messages using actual lilac-generated Claude settings.
 
 Run on the configured target. This exercises the protocol, not the Claude binary.

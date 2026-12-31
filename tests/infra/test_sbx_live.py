@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Portable safety checks for the opt-in live sbx runner."""
 import importlib.util
 from pathlib import Path

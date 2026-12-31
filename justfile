@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 python := env_var_or_default("PYTHON", "python3")
 set positional-arguments
 

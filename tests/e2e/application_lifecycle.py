@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Retained-fixture dry-run, idempotent apply, stop/start and restart persistence checks."""
 import argparse
 import json

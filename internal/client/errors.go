@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package client
 
 // UserError is a fixed, credential-free diagnostic produced by a client adapter.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package registry stores credential references, never credential values.
 package registry
 

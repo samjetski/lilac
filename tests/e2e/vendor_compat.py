@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Manual compatibility checks. Never auto-discover credentials or run all cases."""
 
 import argparse

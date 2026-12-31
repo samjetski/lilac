@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Pure v2 kit preparation, not an sbx lifecycle executor.
 
 Contract: docker/sbx-kits-contrib at 358a89d1cda7f47b37a5a4b60b2ce63be4eab818,

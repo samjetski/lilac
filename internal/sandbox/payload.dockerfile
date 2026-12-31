@@ -1,4 +1,6 @@
 # syntax=docker/dockerfile:1
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 # The official agent templates do not guarantee Python on PATH. Assemble a
 # private interpreter for the guest helper, without changing the agent runtime.
 FROM busybox:1.37 AS python-amd64

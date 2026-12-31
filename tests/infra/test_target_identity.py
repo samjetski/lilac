@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Stable macOS identity fallback never exposes raw platform identifiers."""
 import base64
 import hashlib

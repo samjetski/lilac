@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Integration contracts and evidence
 
 Use these records to check which versions, transports and operations were

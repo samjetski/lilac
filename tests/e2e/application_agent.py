@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Optional official Claude Code binary smoke using unchanged generated settings."""
 import argparse
 import hashlib

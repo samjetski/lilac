@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Doctor: system, target, and end-to-end diagnostics
 
 Related evidence: [gateway and client qualification](../specs/application-e2e.md), [native-store access](../specs/credentials.md), and [sbx runtime behavior](../specs/target-runtimes.md). For commands see [diagnosing a gateway or client](../usage.md#diagnose-the-gateway-or-a-client).

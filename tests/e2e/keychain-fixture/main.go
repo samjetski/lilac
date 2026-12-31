@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 //go:build e2e
 
 // A standalone, explicitly invoked fixture; never linked into the CLI.

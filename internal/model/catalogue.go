@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package model contains the control-plane values shared by adapters.
 package model
 
