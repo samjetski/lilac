@@ -170,8 +170,9 @@ Keychain first and retry setup. The foreground deadline defaults to `2m` (maximu
 `10m`); expiration cannot dismiss an already pending native dialog.
 
 The shared native GUI fixture has verified Deny / Allow Once / Always Allow and
-fresh-process approval persistence. The actual application authorization command
-has not yet been live-qualified, nor has full macOS application setup/UI E2E.
+fresh-process approval persistence. The [signed RC upgrade test](../specs/credentials.md#macos-signed-upgrade-v010-rc1)
+verified foreground recovery using the application command for a fixture-created
+item. Full macOS application setup/UI E2E remains separate.
 Linux users unlock through their desktop or Secret Service tools; a Linux
 authorization UI is not implemented.
 
