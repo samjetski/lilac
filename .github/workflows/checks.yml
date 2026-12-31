@@ -1,0 +1,73 @@
+name: Checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  anthropic-fixture:
+    name: Anthropic Messages through LiteLLM
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      LITELLM_MASTER_KEY: sk-disposable-tool-fixture
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-go@v7.0.0
+        with:
+          go-version-file: go.mod
+      - name: Install pinned native clients and build Lilac
+        run: |
+          npm install --prefix "$RUNNER_TEMP/native" @opencode/cli@2.4.3 @anthropic-ai/claude-code@2.1.332
+          echo "$RUNNER_TEMP/native/node_modules/.bin" >> "$GITHUB_PATH"
+          go build -o bin/lilac ./cmd/lilac
+      - name: Serve the fixture alias on loopback
+        run: |
+          docker run -d --name anthropic-fixture --network host -e LITELLM_MASTER_KEY \
+            -v "$PWD/tests/e2e/anthropic_gateway.yaml:/fixture.yaml:ro" \
+            ghcr.io/berriai/litellm@sha256:b7b9e2c306343721802253d0dd9436b9634a2eb4e14da7c7cf06c5c7b7530802 \
+            --config /fixture.yaml --host 127.0.0.1 --port 44100
+          curl --retry 45 --retry-delay 2 --retry-connrefused -fsS \
+            -H "Authorization: Bearer $LITELLM_MASTER_KEY" http://127.0.0.1:44100/v1/models -o /dev/null
+      - name: Verify native streaming, tool results, images and effort
+        run: python3 -B tests/e2e/anthropic_tools.py bin/lilac --gateway-port 44100 --upstream-port 44101
+      - if: always()
+        run: docker rm -f anthropic-fixture || true
+  portable:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15]
+        python: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-go@v7.0.0
+        with:
+          go-version-file: go.mod
+      - uses: actions/setup-python@v7.0.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Fetch Go dependencies
+        run: go mod download
+      - name: Check dependency tidiness
+        run: |
+          go mod tidy
+          git diff --exit-code -- go.mod go.sum
+      - name: Format, vet, unit, integration, race, and build
+        run: python scripts/check.py check
+        env:
+          GOPROXY: 'off'
+          GOTOOLCHAIN: local

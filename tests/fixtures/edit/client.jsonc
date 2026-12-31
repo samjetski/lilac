@@ -1,0 +1,12 @@
+// client preferences
+{
+  "unknown": {"url": "https://example.invalid/", "n": 9007199254740993},
+  "provider": {
+    "endpoint": "old", // keep endpoint note
+    "enabled": true,
+    // keep provider tail
+  },
+  "list": [1, 2,],
+  // keep root tail
+}
+// keep document tail

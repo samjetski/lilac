@@ -1,0 +1,26 @@
+# Native gateway settings
+model_list:
+  - model_name: coding # public group
+    litellm_params:
+      model: azure/coding-east
+      api_key: os.environ/EAST_KEY
+      api_base: https://east.example.invalid/
+    model_info:
+      id: coding-east
+      input_cost_per_token: 0.000001 # manual price
+      vendor_extension: {enabled: true}
+  - model_name: coding
+    litellm_params:
+      model: azure/coding-west
+      api_key: os.environ/WEST_KEY
+    model_info:
+      id: coding-west
+      input_cost_per_token: 0.000002
+router_settings:
+  model_group_alias: {fast: coding}
+unknown_feature:
+  description: |
+    Keep this native extension.
+    Including its second line.
+  quoted: 'yes'
+# trailing gateway comment

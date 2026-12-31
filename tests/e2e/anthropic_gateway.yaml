@@ -1,0 +1,13 @@
+model_list:
+  - model_name: lilac-fixture
+    litellm_params:
+      model: anthropic/claude-sonnet-4-6
+      api_key: fixture-upstream
+      api_base: http://127.0.0.1:44101
+    model_info:
+      mode: chat
+      max_input_tokens: 16000
+      max_output_tokens: 4096
+      lilac_context_window: 18000
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
