@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Desktop Keychain probe
 
 For outcomes and release limits, see the [Keychain evidence](../specs/credentials.md#macos-production-callback-and-ad-hoc-replacement).

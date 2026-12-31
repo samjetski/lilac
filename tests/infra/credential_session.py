@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in persistent Linux Secret Service fixture. Metadata contains no secrets."""
 import argparse
 import json

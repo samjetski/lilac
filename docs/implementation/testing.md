@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Testing Lilac
 
 Run the [portable checks](../contributing.md#commands) first.

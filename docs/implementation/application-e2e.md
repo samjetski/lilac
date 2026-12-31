@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Application E2E procedures
 
 See the [versioned gateway and client results](../specs/application-e2e.md) for what these runs established.

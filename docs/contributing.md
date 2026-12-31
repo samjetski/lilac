@@ -1,4 +1,11 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Contributing to Lilac
+
+By submitting a contribution, you agree to license it under the same terms as
+Lilac: the [GNU General Public License](../LICENCE), version 3 or (at the
+recipient's option) any later version (`GPL-3.0-or-later`). Use the SPDX
+identifier `GPL-3.0-or-later` in new source file headers.
 
 Start with the [architecture](implementation/architecture.md) for component ownership and the [control plane](implementation/control-plane.md) for CLI dispatch and preference resolution. When changing a subsystem, use its development guide:
 

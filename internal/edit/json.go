@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package edit implements bounded, in-memory native configuration edits.
 // Callers own observation, hashes and writes; errors never return partial output.
 package edit

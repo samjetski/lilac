@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package secrets
 
 // Isolated is a disposable native probe store. Close deletes only its keychain.

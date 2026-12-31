@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Working on Lilac
 
 Start with [Contributing](docs/contributing.md) for toolchain requirements,

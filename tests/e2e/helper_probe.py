@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in real SSH checks of the embedded target helper in a disposable directory."""
 import argparse
 import json

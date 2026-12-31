@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in full Lilac -> native client -> loopback fixture smoke; no paid provider."""
 import argparse
 from collections import Counter

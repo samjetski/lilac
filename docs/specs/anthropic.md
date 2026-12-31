@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Anthropic Messages through LiteLLM
 
 **Upstream contracts.** Anthropic’s [Models API](https://platform.claude.com/docs/en/api/models/list)

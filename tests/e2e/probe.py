@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Executed through verified SSH; request (including virtual key) arrives on stdin.
 
 This is a protocol probe, not lilac client setup or a credential-store backend.

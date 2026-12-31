@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package app connects planning, gateway credentials, native storage and the
 // operational registry. Callers supply already-resolved preferences.
 package app

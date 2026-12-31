@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Plan or create an immutable local Lilac release tag. Never pushes or merges."""
 
 import argparse

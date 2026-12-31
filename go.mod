@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 module github.com/samjetski/lilac
 
 go 1.27.2

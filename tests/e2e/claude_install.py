@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in official client installation in a disposable local/SSH HOME."""
 import argparse
 import json

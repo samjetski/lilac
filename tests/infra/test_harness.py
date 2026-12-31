@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Mandatory portable tests. No Docker daemon, SSH server, or provider accounts."""
 import contextlib
 import copy

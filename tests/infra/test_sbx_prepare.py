@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Portable kit preparation/guest fixture and isolated native-probe wiring tests."""
 import contextlib
 import copy

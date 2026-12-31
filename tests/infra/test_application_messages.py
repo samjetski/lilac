@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Probe contract tests; these do not count as live gateway coverage."""
 import importlib.util
 import json

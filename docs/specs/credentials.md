@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Credential backends and sandbox callbacks: evidence
 
 See [host credential storage](../implementation/credentials.md) for the Lilac registry and callback implementation.

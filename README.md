@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Lilac
 
 Lilac runs a LiteLLM gateway and configures Claude Code and OpenCode V2 to use it. Connect a client on your machine, on an SSH host, or in a Docker Sandbox. Each binding has its own gateway credential; clients do not need your upstream provider key.
@@ -36,3 +38,8 @@ lilac doctor --local --client opencode
 - [Inspect bindings, rotate keys and recover interrupted setup](docs/usage.md#keys-recovery-and-inspection).
 
 Working on Lilac itself? See [Contributing](docs/contributing.md) for development setup, implementation guides and tests.
+
+## Licence
+
+Lilac is free software licensed under the [GNU General Public License](LICENCE),
+either version 3 or (at your option) any later version (`GPL-3.0-or-later`).

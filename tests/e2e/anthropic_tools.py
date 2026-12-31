@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in: both native clients through a disposable LiteLLM Anthropic route.
 
 Run only with the loopback fixture configuration in docs/implementation/anthropic.md.

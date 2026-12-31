@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Install and update Lilac
 
 Install Git and Go **1.27.2+** first. On macOS, install Xcode Command Line Tools

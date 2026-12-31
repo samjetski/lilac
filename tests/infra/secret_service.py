@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in isolated headless Linux Secret Service smoke fixture (not a backend).
 
 Run as an unprivileged disposable Linux user. The parent creates a private home

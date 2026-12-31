@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Isolated E2E infrastructure
 
 For version-specific results, see the [SSH and sbx evidence](../specs/target-runtimes.md). The synthetic sbx lane below is distinct from the [production kit workflow](../usage.md#docker-sandboxes-sbx).

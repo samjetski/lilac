@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in live callback probe for an existing, disposable sbx fixture.
 
 The operator supplies an authenticated SSH alias, exact sandbox identity, prepared

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Portable repository checks using Python 3.10+ and the standard library."""
 
 import argparse

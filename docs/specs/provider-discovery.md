@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Foundry and oMLX model identity
 
 | Source | Projection in Lilac |

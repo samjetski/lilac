@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # LiteLLM gateway and client qualification
 
 [Reproduction and cleanup](../implementation/application-e2e.md). The results and limitations below describe the recorded runs.

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 
 # Shared by the piped and working-copy installers; also handles older revisions.
 # Only stamp a release from a real tag on the checked-out commit, never from a

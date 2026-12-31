@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Synthetic ordinary-JSON setup and proxy protocol probe; no app setup claims.
 
 Copied into a v2 kit's run-specific payload directory. It never accepts a real

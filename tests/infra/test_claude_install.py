@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Native installer protocol tests: isolated HOME, fake download, real subprocesses."""
 import importlib.util
 import io

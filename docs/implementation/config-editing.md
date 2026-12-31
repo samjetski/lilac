@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Bounded configuration editing
 
 These packages implement the native-document and target-helper contracts in

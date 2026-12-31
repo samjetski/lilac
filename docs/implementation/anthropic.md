@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
 # Anthropic route selection and qualification
 
 Keep discovery opt-in. `provider models anthropic` queries the official origin

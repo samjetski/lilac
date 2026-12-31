@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Package gateway manages a native LiteLLM gateway and its administrative API.
 package gateway
 

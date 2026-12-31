@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 //go:build e2e
 
 // Explicit fixture provisioning only; never linked into the production CLI.

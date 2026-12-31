@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 # Native gateway settings
 model_list:
   - model_name: coding # public group

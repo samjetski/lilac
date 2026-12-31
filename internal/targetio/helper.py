@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Version 1 single-file target protocol. Python 3.10+, standard library only."""
 import base64
 import decimal

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Opt-in real gateway lifecycle fixture on an explicitly authorized Docker host."""
 import argparse
 import json
