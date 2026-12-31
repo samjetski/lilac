@@ -245,7 +245,19 @@ logout, reboot, certificate-signed upgrades, or arbitrary executable changes.
 The production callback remained non-interactive throughout; approval dialogs
 were enabled only in the explicitly gated test worker. The report contains no
 credential or generated password. No further ad-hoc GUI approval rerun is needed
-for these cases; the certificate/signing and OS-session qualifications remain open.
+for these cases.
+
+### macOS signed upgrade (v0.1.0-rc.1)
+
+On one Mac, an older signed Lilac build read a fixture-created Keychain item
+noninteractively before and after a real logout/login. Installing the RC at
+the same path changed the binary; its signature satisfied the old binary's
+pinned signing requirement. The RC's first noninteractive read was denied
+(`-25293`). After `lilac credential authorize --binding ID`, a fresh process
+read the same item without interaction. That read also succeeded after a
+second logout/login. No key rotation or binding recreation was needed.
+Whether an item created by ordinary `client setup` behaves the same way is
+still unverified.
 
 ### Linux native verification (2026-10-15)
 

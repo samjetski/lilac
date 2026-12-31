@@ -63,8 +63,9 @@ streaming upstream, with no paid providers. Exact versions and revision-specific
 scope are in that report; portable tests alone do not establish these results.
 
 For native Claude and OpenCode doctor checks over local and loopback SSH, use `tests/e2e/doctor_clients.py`. Full macOS application/UI setup is a separate qualification. External-token adoption has unit coverage, not live application evidence.
-The shared native macOS GUI fixture has approved Always Allow once; the actual
-`credential authorize` command has not yet been live-qualified.
+The [signed macOS upgrade test](../specs/credentials.md#macos-signed-upgrade-v010-rc1)
+verified `credential authorize --binding` recovery and persistence across
+logout/login for a fixture-created item.
 Statusline integration remains separate. For the production sbx path, run on a
 disposable signed-in Linux sbx host:
 

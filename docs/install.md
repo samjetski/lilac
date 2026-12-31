@@ -46,10 +46,17 @@ Only install sources you want to grant the same Keychain access as your existing
 
 Run the installer in your desktop session so Keychain can ask permission to use
 the signing key. Choose **Allow** to approve that use; prompt timing is controlled
-by macOS, not by Bash sessions. On the first switch from an ad-hoc build, run
-`lilac credential authorize --all` and choose **Always Allow** for the existing
-lilac credentials. Subsequent builds signed with the same identity should retain
-that access. A signing or verification failure leaves your installed binary in place.
+by macOS, not by Bash sessions. A signing or verification failure leaves your
+installed binary in place.
+
+**After an upgrade**, background credential reads may require authorization
+again, even when both builds use the same signing identity. If a read reports
+`credential store requires foreground unlock or authorization` (status `-25293`),
+run `lilac credential authorize --binding ID` in a local desktop Terminal and
+choose **Always Allow**. Use `--all` to authorize all active bindings in the
+selected Lilac root. Neither command rotates the gateway key. In the
+[RC test](specs/credentials.md#macos-signed-upgrade-v010-rc1), a fresh process
+could read the credential after authorization and again after logout/login.
 
 To skip identity setup and signing (for example, on a headless Mac), use
 `./install-local.sh --no-code-signing` or pipe `install.sh` to
